@@ -153,7 +153,7 @@
   background-size: 1em 3.45em;
   color: rgb(214, 222, 226);
   -webkit-text-fill-color: transparent;
-  -webkit-background-clip: text;
+  background-clip: text;
   filter: drop-shadow(0 0 0.05em rgba(0, 0, 0, 0.5))
     drop-shadow(0 0.05em 0.05em rgba(0, 0, 0, 0.5));
   transition-timing-function: inherit;
