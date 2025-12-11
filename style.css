@@ -1,5 +1,5 @@
 :root {
-  --glitter: url('https://assets.codepen.io/13471/silver-glitter-background.png');
+  --glitter: url('assets/image.webp');
 }
 
 .sparkles {
@@ -280,6 +280,7 @@ button {
   width: max-content;
   animation-delay: 3s;
 }
+
 @keyframes iconsLoad {
   from {
     opacity: 0;
